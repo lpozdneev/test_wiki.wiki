@@ -1,3 +1,3 @@
 * [Electrical](Electrical)
     * [ECU](ECU)
-    * [Low Voltage](Low Voltage 1)
+    * [Low Voltage](Low-Voltage-1)
